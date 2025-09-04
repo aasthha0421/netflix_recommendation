@@ -2,6 +2,22 @@
 
 This is a beginner-friendly starter template for building a **Netflix content analysis + simple recommendation** project.
 
+# 🎬 Netflix Recommendation System
+
+A **content-based recommender system** built using the Netflix dataset from Kaggle.  
+It suggests similar movies/shows based on TF-IDF and cosine similarity.  
+The project also has a simple **Flask web app** interface.
+
+---
+
+## 🚀 Features
+- Exploratory Data Analysis (EDA) of Netflix dataset 📊
+- Content-based recommender using **TF-IDF + cosine similarity**
+- Flask web app to search a movie/show and get recommendations
+- Clean, beginner-friendly code and notebook
+
+---
+
 ## What you'll do (step-by-step)
 1) Create and activate a Python virtual environment.
 2) Install dependencies.
